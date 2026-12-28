@@ -23,7 +23,7 @@ Crypto news, markets and open Web3 data. Free, in English and Russian. Nothing h
 | Home Assistant | Price, Fear and Greed and market cap sensors | [integration](https://github.com/web3coverage/homeassistant-web3coverage) |
 | Flow Launcher | `crypto btc` in the launcher | [plugin](https://github.com/web3coverage/Flow.Launcher.Plugin.web3coverage) |
 | PopClip | Select a ticker, see the price | [extension](https://github.com/web3coverage/popclip-web3coverage) |
-| n8n | Node with five operations | [npm](https://www.npmjs.com/package/n8n-nodes-web3coverage) |
+| n8n | Node with five operations | [npm](https://www.npmjs.com/package/n8n-nodes-web3coverage), [source](https://github.com/web3coverage/n8n-nodes-web3coverage) |
 | Hugging Face | Live market page | [Space](https://huggingface.co/spaces/web3coverage/crypto-market-live) |
 | Chrome | Prices and top news in one click | [extension](https://web3coverage.com/extension?utm_source=github&utm_medium=bio&utm_campaign=profile) |
 | Any site | Embeddable price and airdrop widgets | [widgets](https://web3coverage.com/widgets?utm_source=github&utm_medium=bio&utm_campaign=profile) |
