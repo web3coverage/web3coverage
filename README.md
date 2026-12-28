@@ -17,7 +17,7 @@ Crypto news, markets and open Web3 data. Free, in English and Russian. Nothing h
 | Where | What you get | Link |
 |:---|:---|:---|
 | GitHub Actions | Price table and Fear and Greed index in a README or workflow | [crypto-market-action](https://github.com/marketplace/actions/crypto-market-snapshot) |
-| Python | Client and `web3coverage` command | [PyPI](https://pypi.org/project/web3coverage/) |
+| Python | Client and `web3coverage` command | [PyPI](https://pypi.org/project/web3coverage/), [source](https://github.com/web3coverage/web3coverage-python) |
 | Obsidian | Prices, news and unlocks in notes | [plugin](https://community.obsidian.md/plugins/web-three-coverage-crypto) |
 | JetBrains IDEs | Price in the status bar, tool window with news and unlocks | [plugin](https://plugins.jetbrains.com/plugin/37601-web3coverage-crypto) |
 | Home Assistant | Price, Fear and Greed and market cap sensors | [integration](https://github.com/web3coverage/homeassistant-web3coverage) |
