@@ -6,11 +6,11 @@ Crypto news, markets and open Web3 data. Free, in English and Russian. Nothing h
 
 **For AI agents**
 
-[crypto-data-mcp](https://github.com/web3coverage/crypto-data-mcp) is a remote MCP server at `https://web3coverage.com/mcp`: prices for the top 100 coins, market overview with the Fear and Greed index, news with short summaries, token unlocks and checked airdrops. Read only. It is in the [Claude connector directory](https://claude.ai/directory/connectors/web3coverage-crypto-data) and in the official MCP Registry as `com.web3coverage/crypto-data`.
+[crypto-data-mcp](https://github.com/web3coverage/crypto-data-mcp) is a remote MCP server at `https://web3coverage.com/mcp`: prices for the top 100 coins, market overview with the Fear and Greed index, news with short summaries, token unlocks and checked airdrops. Read only. Listed in the [Claude connector directory](https://claude.ai/directory/connectors/web3coverage-crypto-data), in the official MCP Registry as `com.web3coverage/crypto-data` and in the [TensorBlock MCP index](https://tensorblock.co/mcp/servers/github-web3coverage-crypto-data-mcp-2466ef83).
 
 **Open data**
 
-[web3-open-data](https://github.com/web3coverage/web3-open-data) holds free datasets under CC BY 4.0: Web3 Hiring Index, Upbit and Bithumb listings, Korea premium, crypto exchange licence registries, airdrops calendar. Short [research notes](https://github.com/web3coverage/web3-open-data/tree/main/research) cover where the biggest exchanges are licensed, crypto hacks of 2026 and prices after Korean listings.
+[web3-open-data](https://github.com/web3coverage/web3-open-data) holds free datasets under CC BY 4.0: Web3 Hiring Index, Upbit and Bithumb listings, Korea premium, crypto exchange licence registries, airdrops calendar. Short [research notes](https://github.com/web3coverage/web3-open-data/tree/main/research) cover where the biggest exchanges are licensed, crypto hacks of 2026 and prices after Korean listings. The datasets are listed in [awesome-web3-data](https://github.com/DROOdotFOO/awesome-web3-data).
 
 **The same data where you work**
 
